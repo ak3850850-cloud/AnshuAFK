@@ -1,7 +1,7 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SenpaiSoull",
+    "username": "Minecraft",
     "password": "",
     "type": "offline"
   },
@@ -12,14 +12,14 @@
   },
   "position": {
     "enabled": true,
-    "x": 0,
-    "y": 100,
-    "z": 0
+    "x": 48,
+    "y": 180,
+    "z": -31
   },
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "Perzuu"
+      "password": ""
     },
     "anti-afk": {
       "enabled": true,
